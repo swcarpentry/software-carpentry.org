@@ -22,19 +22,19 @@ people:
   country: DE
   position: 
 
-- person_name: Samantha Ahern
-  github: quirksahern
-  country: GB
-  position:
-
 - person_name: Aman Goel
   github: amangoel185
   country: GB
   position:
 
-- person_name: Martino Sorbaro
-  github: martinosorb
-  country: IT
+- person_name: Amanda Kis
+  github: somet-code
+  country: US
+  position:
+
+- person_name: Ann James
+  github: ann-james
+  country: US
   position:
 
 
